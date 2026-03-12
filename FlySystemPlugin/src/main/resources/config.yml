@@ -1,0 +1,21 @@
+# Sistem Fly - Configurație
+fly:
+  # Timp necesar pe server pentru a obține 1 oră de fly (în secunde)
+  timp_necesar_ore: 3600  # 1 oră = 3600 secunde
+  
+  # Durata unui fly session (în secunde) 
+  durata_fly_ore: 3600    # 1 oră de zbor = 3600 secunde
+  
+  # Viteza zborului (1.0 = normal)
+  viteza_zbor: 0.5
+  
+  # Mesaje
+  mesaje:
+    fly_activat: "&6[Fly] &aZborul a fost &2ACTIVAT&a! ✈️"
+    fly_dezactivat: "&6[Fly] &cZborul a fost &4DEZACTIVAT&c!"
+    nu_ai_fly: "&6[Fly] &cNu ai flux disponibil!"
+    ai_castigat_fly: "&6[Fly] &a🎉 FELICITARI! Ai obținut &e1 ORĂ DE FLY&a! Folosește /fly!"
+    playtime_info: "&6[Playtime] &eAi stat &6{ore}h {minute}m {secunde}s"
+    fly_time_remaining: "&6[Fly] &eTimp zbor rămas: &6{ore}h {minute}m {secunde}s"
+    fly_expired: "&6[Fly] &cFlux-ul tău a expirat!"
+    ai_nevoie_mai_mult_timp: "&6[Playtime] &eAi nevoie să mai stai &6{ore}h {minute}m {secunde}s pentru a obține fly"

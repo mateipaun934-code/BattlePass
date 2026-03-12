@@ -1,0 +1,27 @@
+name: FlySystem
+version: 1.0.0
+description: Sistem de zbor - stai 1 oră și primești 1 oră de fly!
+author: matei
+main: com.matei.fly.FlySystemPlugin
+api-version: 1.21
+
+commands:
+  fly:
+    description: Activează/Dezactivează zborul tău
+    usage: /fly
+    aliases: [f, zboar]
+  flystatus:
+    description: Afișează status fly-ului tău
+    usage: /flystatus
+    aliases: [fstatus, fs]
+  flyadmin:
+    description: Comenzi admin pentru fly
+    usage: /flyadmin
+
+permissions:
+  fly.use:
+    description: Permite folosirea zborului
+    default: true
+  fly.admin:
+    description: Admin fly commands
+    default: op
